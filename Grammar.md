@@ -2,6 +2,17 @@
 
 ## Phonology
 
+The phonemes of Midwestern Entish are divided into creaks and rustles.
+Creaks and rustles both vary in duration and creaks also vary in pitch while rustles vary in volume.
+
+Rustle volume comes in 5 levels, denoted `pp`, `p`, `mp`, `f`, and `ff` and 9 lenghts, from 1 to 9.
+Individual rustles are written as, e.g., `Rpp2` (very quiet and quite short), `Rf5` (fairly loud and moderate length), or `Rmp9` (medium volume and maximum length).
+
+Creaks have 7 pitches, denoted `A` through `G` and the same gradations of length.
+Creaks are written as, e.g., `CA1` (short low creak), `CF5` (medium-length high creak), or `CD9` (long medium-pitch creak).
+
+A single utterance generally does not have multiple creaks in it, due to pronunciation difficulties.
+
 ## Morphology
 
 ## Syntax and Discourse Structure
