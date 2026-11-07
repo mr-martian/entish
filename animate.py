@@ -38,7 +38,6 @@ class Sentence:
 
     @staticmethod
     def from_csv(rows):
-        print(rows)
         words = {r['id']: r for r in rows}
         seq = [r['id'] for r in rows if r['id'] != '0']
         ret = Sentence(words, seq)
@@ -56,6 +55,7 @@ class Sentence:
             if ' ' not in blob['rel']:
                 lines.append(f'n{wid} [label="{node_label}"];')
             else:
+                # TODO: incorrect guesses
                 lines.append(f'n{wid} [label=<{node_label}>, {{skip{wid}}}];')
                 # TODO: error checking
                 a, rel, b = blob['rel'].split()
@@ -67,7 +67,6 @@ class Sentence:
         with open(prefix + 'raw.dot', 'w') as fout:
             fout.write(graph)
         graph_args = {'skip'+w: 'style=invis' for w in self.seq}
-        print(graph_args)
         for wid in self.seq:
             graph_args['skip'+wid] = ''
             fname = prefix + f'w{wid}'
@@ -94,7 +93,6 @@ with open(args.infile, newline='') as fin:
     reader = csv.DictReader(fin, dialect=dialect)
     pieces = []
     for row in reader:
-        print(row)
         if not row['id'] or row['id'] == '0':
             if pieces:
                 sentences.append(Sentence.from_csv(pieces))
