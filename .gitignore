@@ -1,2 +1,8 @@
 build/
 *#
+phonemes/
+*.mp4
+*.wav
+*.mp3
+*.prof
+*.aup3
